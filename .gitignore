@@ -1,0 +1,10 @@
+__pycache__/
+.pytest_cache/
+.venv/
+venv/
+*.py[cod]
+
+# These files contain local holdings and cached quotes; do not publish them.
+data/portfolio.csv
+data/price_cache.csv
+portfoliog03.zip
